@@ -1,10 +1,8 @@
 # General
 
-## Ini settings
+## Mod compatibility (#524)
 
-### Mod compatibility
-
-In `XComGame.ini` mods can specify an array of incompatible and/or required mods. This will be used to show an warning popup if they are present. (#524)
+In `XComGame.ini` mods can specify an array of incompatible and/or required mods. This will be used to show an warning popup if they are present
 
 ```
 [ModSafeName CHModDependency]
@@ -15,10 +13,10 @@ In `XComGame.ini` mods can specify an array of incompatible and/or required mods
 DisplayName="Fancy Mod"
 ```
 
-### DLC Run Order
+## DLC Run Order (#511)
 
 In `XComGame.ini` mods can define an array of other mods which dlc hooks should run before and/or after the mods dlc hook.
-LoadPriority can be RUN_STANDARD, RUN_FIRST or RUN_LAST. RunBefore and RunAfter only work within the defined LoadPriority group. Only change load priority if you really sure that its needed for you mod (#511)
+LoadPriority can be RUN_STANDARD, RUN_FIRST or RUN_LAST. RunBefore and RunAfter only work within the defined LoadPriority group. Only change load priority if you really sure that its needed for you mod
 ```
 [ModSafeName CHDLCRunOrder]
 +RunBefore=OtherModSafeName
@@ -28,10 +26,9 @@ RunPriorityGroup=RUN_STANDARD
 
 # Strategy
 
-## OverrideNextRetaliationDisplay
+## OverrideNextRetaliationDisplay (#667)
 
 ```
-Issue: #667
 EventID: OverrideNextRetaliationDisplay
 EventData: XComLWTuple {
   Data: [
